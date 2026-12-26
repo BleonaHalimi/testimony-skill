@@ -1,0 +1,17 @@
+{
+  "name": "testimony-skill",
+  "owner": {
+    "name": "Bleona Halimi",
+    "url": "https://github.com/BleonaHalimi"
+  },
+  "metadata": {
+    "description": "Add Testimony API docs to a Laravel Rust app, and keep them complete, stable and free of secrets."
+  },
+  "plugins": [
+    {
+      "name": "documenting-apis-with-testimony",
+      "source": "./",
+      "description": "Add Testimony API docs to a Laravel Rust app, and keep them complete, stable and free of secrets."
+    }
+  ]
+}

@@ -32,6 +32,13 @@ See [SECURITY.md](SECURITY.md).
 npx skills add BleonaHalimi/testimony-skill
 ```
 
+Or, in Claude Code, as a plugin:
+
+```shell
+claude plugin marketplace add BleonaHalimi/testimony-skill
+claude plugin install documenting-apis-with-testimony@testimony-skill
+```
+
 Or from a local copy:
 
 ```shell

@@ -1,0 +1,19 @@
+{
+  "name": "documenting-apis-with-testimony",
+  "version": "1.0.0",
+  "description": "Add Testimony API docs to a Laravel Rust app, and keep them complete, stable and free of secrets.",
+  "author": {
+    "name": "Bleona Halimi",
+    "url": "https://github.com/BleonaHalimi"
+  },
+  "homepage": "https://github.com/BleonaHalimi/testimony-skill",
+  "repository": "https://github.com/BleonaHalimi/testimony-skill",
+  "license": "MIT",
+  "keywords": [
+    "laravel-rust",
+    "rust",
+    "api-docs",
+    "testimony",
+    "openapi"
+  ]
+}

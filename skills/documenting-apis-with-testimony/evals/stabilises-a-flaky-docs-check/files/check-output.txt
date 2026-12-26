@@ -1,0 +1,6 @@
+The docs in docs/api are out of date. Since they were built:
+
+  - POST /api/orders (201): the response field `reference` has a different value
+  - POST /api/password-resets (201): the response field `reset_link` has a different value
+
+If the API changed on purpose, run `cargo testimony build` and commit docs/api.

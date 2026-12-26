@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: stabilises-a-flaky-docs-check
+expected_outcome: |
+  Explains that both differences come from values made at random on every run, not API changes.
+  Makes the order reference repeatable in tests, with the predictable version only in the tests,
+  and keeps the password reset token random, fixing the reset link's exposure instead: a reset
+  link holding the token shouldn't be in an API response, or must sit under a hidden name.
+context:
+  scaffold_script: place-files.sh

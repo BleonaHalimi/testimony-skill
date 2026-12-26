@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: The skill is found by the skills CLI
+        run: npx --yes skills add . --list | tee skills.txt && grep -q documenting-apis-with-testimony skills.txt
+      - name: Every file the skill links to exists
+        run: |
+          cd skills/documenting-apis-with-testimony
+          for link in $(grep -oE '\]\((references/[^)]+)\)' SKILL.md | sed -E 's/^\]\(|\)$//g'); do
+              test -f "$link" || { echo "::error::SKILL.md links to a missing $link"; exit 1; }
+          done
